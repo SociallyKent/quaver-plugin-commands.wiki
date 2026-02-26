@@ -1,3 +1,3 @@
 functions()
-- How to put organize functions into tables
+- How to use and create tabled functions
 - Using local functions
