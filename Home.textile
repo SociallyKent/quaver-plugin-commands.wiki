@@ -1,4 +1,3 @@
-Index
-# Creating with
+# Sections
 ** "imgui":https://github.com/SociallyKent/quaver-plugin-commands/wiki/imgui
-** "Table":https://github.com/SociallyKent/quaver-plugin-commands/wiki/Drag-and-Drop/_edit drawing large lists with tables
+** "Quaver":https://github.com/SociallyKent/quaver-plugin-commands/wiki/Quaver
