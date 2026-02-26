@@ -1,3 +1,4 @@
-# Sections
+# Knowledge Sections
+** "Lua":https://github.com/SociallyKent/quaver-plugin-commands/wiki/Lua
 ** "imgui":https://github.com/SociallyKent/quaver-plugin-commands/wiki/imgui
 ** "Quaver":https://github.com/SociallyKent/quaver-plugin-commands/wiki/Quaver
